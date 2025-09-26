@@ -485,7 +485,7 @@ section.primary {
 /* Archive */
 .archive{
     display: grid;
-    grid-template-columns: repeat(2, 33vw);
+    grid-template-columns: repeat(2, 50vw);
     gap: 0;
 }
 
